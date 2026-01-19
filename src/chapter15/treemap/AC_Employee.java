@@ -1,11 +1,11 @@
 package chapter15.treemap;
 
-public class Employee {
+public class AC_Employee {
 	
 	String name;
 	int age;
 
-	public Employee(String name, int age) {
+	public AC_Employee(String name, int age) {
 		this.name = name;
 		this.age = age;
 	}
